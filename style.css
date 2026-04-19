@@ -1,0 +1,342 @@
+* {
+   margin: 0;
+   padding: 0;
+   font-family: sans-serif;
+
+}
+.first {
+   display: flex;
+   justify-content: space-between;
+align-items:flex-start;
+   padding: 0 80px;
+   background: #020202;
+   border-bottom: 1px solid gray;
+}
+
+.left {
+   width: 50%;
+   color: aliceblue;
+   margin-left: 50px;
+}
+
+.left p {
+
+   font-size: 56px;
+   margin-top: 270px;
+
+}
+
+.left h1 {
+   margin-top: 10px;
+   margin-bottom: 20px;
+}
+
+.left span {
+   margin-top: 50px;
+   font-size: 20px;
+}
+
+.btns {
+   display: flex;
+   gap: 16px;
+   margin-top: 30px;
+}
+
+.primary {
+
+   padding: 14px 32px;
+   border: none;
+   border-radius: 14px;
+   background: linear-gradient(90deg, #7b61ff, #00d4ff);
+   color: white;
+   font-size: 20px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: 0.3s ease;
+   box-shadow: 0 0 20px rgba(0, 212, 255, 0.25);
+   text-decoration: none;
+}
+
+.primary:hover {
+   transform: translateY(-3px);
+   box-shadow: 0 0 30px rgba(0, 212, 255, 0.45);
+}
+
+.secondary {
+   padding: 14px 32px;
+   border: 1px solid rgba(255, 255, 255, 0.2);
+   border-radius: 14px;
+   background: transparent;
+   color: white;
+   font-size: 20px;
+   font-weight: 500;
+   cursor: pointer;
+   transition: 0.3s ease;
+   text-decoration: none;
+}
+
+.secondary:hover {
+   background: rgba(255, 255, 255, 0.08);
+   border-color: rgba(255, 255, 255, 0.4);
+   transform: translateY(-3px);
+}
+
+
+
+.right {
+   position: relative;
+   width: 45%;
+    overflow: hidden;
+}
+
+
+.right video {
+   width: 100%;
+   display: block;
+margin-top: -120px;
+   border-radius: 25px;
+object-fit:cover;
+
+  
+}
+
+.video-overlay{
+   position:absolute;
+   top:0;
+   left:0;
+   width:100%;
+   height:100%;
+   border-radius:20px;
+   background:
+      linear-gradient(to right,
+         #000 0%,
+         rgba(0,0,0,0.85) 12%,
+         rgba(0,0,0,0) 35%
+      ),
+      linear-gradient(to left,
+         #000 0%,
+         rgba(0,0,0,0.7) 10%,
+         rgba(0,0,0,0) 30%
+      ),
+      linear-gradient(to top,
+         #000 0%,
+         rgba(0,0,0,0.9) 12%,
+         rgba(0,0,0,0) 28%
+      );
+}
+
+
+.main-box {
+   background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+   height: 60vh;
+  
+  display: flex;
+  flex-direction: column; /* Isse 2 rows banengi */
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+   border-bottom: 1px solid gray;
+  
+}
+
+/* Pehli Row (Heading ko center karne ke liye) */
+#row-heading {
+  flex: 1; 
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  color: white;   
+  gap: 20px;
+  
+}
+#row-heading::before,
+#row-heading::after{
+   content: "";
+   width: 180px;
+   height: 1px;
+   background-color: #474747eb;
+}
+#row-heading::before{
+   background: linear-gradient(to right,
+   rgba(255,255,255,0) 0%,
+   rgba(255,255,255,0.3)100%);
+}
+#row-heading::after{
+   background: linear-gradient(to left,
+   rgba(255,255,255,0) 0%,
+   rgba(255,255,255,0.3)100%);
+}
+
+
+/* Doosri Row (3 Videos ke liye) */
+.row-videos {
+  flex: 3; 
+  display: flex;
+  justify-content: space-evenly; 
+  align-items: center;
+  gap: 20px; 
+}
+
+.video-card {
+  flex: 1; 
+  max-width: 30%; 
+}
+
+.video-card video {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(102, 101, 101, 0.793);
+  border-radius: 8px; 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.caption {
+  font-family: sans-serif;
+  font-size: 1rem;
+  color: #f5f2f2; 
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+}
+.second-box{
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+   height: 60vh;
+  
+  display: flex;
+  flex-direction: column; 
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+   border-bottom: 1px solid gray;
+}
+.row-images{
+   flex: 3; 
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px; 
+}
+.image-card {
+  flex: 1; 
+  max-width: 30%; 
+}
+
+.image-card img{
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(102, 101, 101, 0.793);
+ 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+html{
+   scroll-behavior: smooth;
+}
+.third-box{
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+   height: 60vh;
+  
+  display: flex;
+  flex-direction: column; 
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+   border-bottom: 1px solid gray;
+   
+}
+.pics{
+    flex: 1; 
+  max-width: 30%; 
+}
+.pics img{
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(102, 101, 101, 0.793);
+ 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+}
+.arrow{
+   width:30px;
+   height:2px;
+   background:linear-gradient(to right,#00d4ff,transparent);
+   position:relative;
+   top:-15px;
+}
+
+.arrow::after{
+   content:'';
+   position:absolute;
+   right:0;
+   top:-4px;
+   border-left:8px solid #00d4ff;
+   border-top:5px solid transparent;
+   border-bottom:5px solid transparent;
+}
+.last {
+   background: linear-gradient(135deg, #040404 0%, #1a1a1a 50%, #000000 100%);
+   height: 60vh;
+  position: relative;
+  display: flex;
+  flex-direction: column; /* Isse 2 rows banengi */
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+   border-bottom: 1px solid gray;
+}
+.last p{
+ 
+   
+   background: linear-gradient(to right, #1c1c1c, #2f2f2f, rgb(34, 33, 33)); /* Apne pasand ke colors dalein */
+  background-clip: text; /* Gradient ko text ke andar lock karta hai */
+  -webkit-text-fill-color: transparent; /* Text ka asli rang hata deta hai */
+  font-weight: bold; /* Bold text par gradient zyada achha dikhta hai */
+  font-size: 20px;
+   
+}
+.last h1{
+    color: #f5f2f2; 
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+  margin-top: 10px;
+}
+#contact{
+   display: flex;
+ justify-content: center; 
+  align-items: center; 
+  color: white;   
+  gap: 20px;
+
+  
+}
+#contact::before,
+#contact::after{
+   content: "";
+   width: 180px;
+   height: 1px;
+   background-color: #474747eb;
+}
+#contact::before{
+   background: linear-gradient(to right,
+   rgba(255,255,255,0) 0%,
+   rgba(255,255,255,0.3)100%);
+}
+#contact::after{
+   background: linear-gradient(to left,
+   rgba(255,255,255,0) 0%,
+   rgba(255,255,255,0.3)100%);
+}
+.can{
+   display: flex;
+justify-content: space-between;
+   top: 50px;
+   position: relative;
+   
+   font-size: 20px;
+}
+.can h2{
+   font-size: 20px;
+   color: aliceblue;
+}
+.can img{
+   width: 50px;
+   height: auto;
+}
